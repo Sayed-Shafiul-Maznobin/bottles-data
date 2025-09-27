@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Flask",
+    "capacity": "32oz",
+    "material": "Stainless Steel",
+    "price": 39.95,
+    "longevity": 10,
+    "hotColdCompatible": true,
+    "description": "Double-wall vacuum insulated. Keeps drinks hot for 12 hours and cold for 24 hours."
+  },
+  {
+    "id": 2,
+    "brand": "Nalgene",
+    "capacity": "16oz",
+    "material": "Plastic",
+    "price": 11.99,
+    "longevity": 5,
+    "hotColdCompatible": false,
+    "description": "Lightweight and durable. Best for cold drinks and outdoor use."
+  },
+  {
+    "id": 3,
+    "brand": "CamelBak",
+    "capacity": "25oz",
+    "material": "Plastic",
+    "price": 14.00,
+    "longevity": 4,
+    "hotColdCompatible": false,
+    "description": "Features a built-in straw. Ideal for workouts and hydration on the go."
+  },
+  {
+    "id": 4,
+    "brand": "S'well",
+    "capacity": "17oz",
+    "material": "Stainless Steel",
+    "price": 35.00,
+    "longevity": 8,
+    "hotColdCompatible": true,
+    "description": "Stylish and sleek. Maintains temperature for hours. BPA-free and eco-friendly."
+  },
+  {
+    "id": 5,
+    "brand": "Contigo",
+    "capacity": "24oz",
+    "material": "Plastic",
+    "price": 12.49,
+    "longevity": 4,
+    "hotColdCompatible": false,
+    "description": "Leak-proof lid with auto-seal technology. Great for daily commuting."
+  }
+]
